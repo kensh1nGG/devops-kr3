@@ -1,0 +1,12 @@
+site_name: DevOps Operations Handbook
+site_description: Учебная документация по проверке и публикации изменений
+site_author: "Баксаров Богдан Вячеславович"
+repo_name: kensh1nGG/devops-kr3
+repo_url: https://github.com/kensh1nGG/devops-kr3
+theme:
+  name: mkdocs
+  locale: ru
+nav:
+  - Главная: index.md
+  - Эксплуатация: runbook.md
+  - Журнал инцидентов: incidents.md
